@@ -22,11 +22,6 @@ Below is the comprehensive report:
 
 ![PRNU evaluation metrics across compression codecs and target sizes](results/rawgreen_baseline/image.png)
 
-The complete baseline metrics are available in
-[classification_metrics.txt](results/rawgreen_baseline/classification_metrics.txt),
-[per_class_metrics.csv](results/rawgreen_baseline/per_class_metrics.csv), and
-[confusion_matrix.csv](results/rawgreen_baseline/confusion_matrix.csv).
-
 ### Filter analysis
 
 - **Baseline:** the Wavelet filter is strongest on uncompressed or baseline evaluation,
