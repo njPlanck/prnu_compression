@@ -14,7 +14,7 @@ This is to provides a codec recommendation for severe image degradation at very 
 preserve the integrity of the forensic signal required for SCI. For the experiment, the Adobe Fivek dataset 
 was used with 17 cameras selected between three different camera brands (NIKON, Canon and Sony).
 
-Below is the comprehensive report:
+Below are some of the results:
 
 ## Results
 
@@ -22,20 +22,22 @@ Below is the comprehensive report:
 
 ![PRNU evaluation metrics across compression codecs and target sizes](results/rawgreen_baseline/image.png)
 
+**Wavelet (Top) and Sigma (Bottom) Results**
+
 ### Filter analysis
 
-- **Baseline:** the Wavelet filter is strongest on uncompressed or baseline evaluation,
-  achieving **97.00% accuracy** and **0.9831 AUC**, compared with **94.85% accuracy**
-  and **0.9784 AUC** for the Sigma filter.
-- **Severe compression:** the Sigma filter is generally more robust at the 500 KiB target.
+- Baseline: the Wavelet filter is strongest on uncompressed or baseline evaluation,
+  achieving 97.00% accuracy and 0.9831 AUC, compared with 94.85% accuracy
+  and 0.9784 AUC for the Sigma filter.
+- Severe compression: the Sigma filter is generally more robust at the 500 KiB target.
   Across JPEG, JPEG 2000, JPEG XL, and JPEG XR, it improves accuracy and AUC over the
-  Wavelet filter. At this target, JPEG XR reaches **16.59% accuracy** with Sigma versus
-  **7.93%** with Wavelet, while JPEG 2000 reaches **5.67%** versus **4.79%**.
-- **3 MiB compression:** Sigma also leads for JPEG (**55.41%** versus **51.39%**
-  accuracy), JPEG 2000 (**43.64%** versus **27.67%**), and JPEG XL (**58.33%**
-  versus **53.84%**). JPEG XR is the main exception: Wavelet performs slightly better
-  at 3 MiB (**61.37%** versus **60.86%** accuracy).
-- **Codec recommendation:** increasing the target size substantially restores the
+  Wavelet filter. At this target, JPEG XR reaches 16.59% accuracy with Sigma versus
+  7.93% with Wavelet, while JPEG 2000 reaches 5.67% versus 4.79%.
+- 3 MiB compression: Sigma also leads for JPEG (55.41% versus 51.39%
+  accuracy), JPEG 2000 (43.64% versus 27.67%), and JPEG XL (58.33%
+  versus 53.84%). JPEG XR is the main exception: Wavelet performs slightly better
+  at 3 MiB (61.37% versus 60.86% accuracy).
+- Codec recommendation: increasing the target size substantially restores the
   forensic signal for both filters. JPEG XR and JPEG XL perform best at 3 MiB, but
   JPEG 2000 and JPEG remain much weaker. This result supports using JPEG XR or JPEG XL
   when preserving PRNU-based source identification is a priority.
