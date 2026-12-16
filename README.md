@@ -22,10 +22,6 @@ Below is the comprehensive report:
 
 ![PRNU evaluation metrics across compression codecs and target sizes](results/rawgreen_baseline/image.png)
 
-### Confusion matrix
-
-![Confusion matrix for baseline PRNU source-camera identification](results/rawgreen_baseline/confusion_matrix.png)
-
 The complete baseline metrics are available in
 [classification_metrics.txt](results/rawgreen_baseline/classification_metrics.txt),
 [per_class_metrics.csv](results/rawgreen_baseline/per_class_metrics.csv), and
