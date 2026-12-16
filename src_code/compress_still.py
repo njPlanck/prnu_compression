@@ -17,10 +17,10 @@ from PIL import Image, ImageOps, features
 
 
 DEFAULT_INPUT_DIR = Path(
-    "/home/chinasa/python_projects/fivek_prnu_split/query_set"
+    "../../fivek_prnu_split/query_set"
 )
 DEFAULT_OUTPUT_DIR = Path(
-    "/home/chinasa/python_projects/fivek_prnu_split/query_set_still_compressed_500kb"
+    "../../fivek_prnu_split/query_set_still_compressed_500kb"
 )
 DEFAULT_TARGET_SIZE_KB = [500]
 DEFAULT_TARGET_SIZE_TOLERANCE_KB = 12.0
